@@ -1,3 +1,5 @@
+## Instalation
+To install SimpleSave you have to open the package manager (window>packagemanager). There have to click + and then "Add from git URL". Lastly you have to paste this link https://github.com/M1st3rButt3r/UnitySimpleSave.git and click add. Now you can use SimpleSave!
 ## Basic saving and loading
 You can set and get any serializable type like this:
 ```csharp
