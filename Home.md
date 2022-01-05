@@ -17,7 +17,8 @@ Welcome to the UnitySimpleSave wiki!
 - [ ] Saving/Loading Scenes
 
 ### 2.0 Let's get Swifty
-- [ ] Autosave
+- [ ] Scheduled Save
 - [ ] Autosave Scenes & Prefabs
 - [ ] Backup
 - [ ] Cloud saving (possibly also Steam)
+- [ ] Bolt Support
