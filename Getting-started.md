@@ -7,7 +7,7 @@ You can set and get any serializable type like this:
 void Start() 
 {
     SimpleSave.Set("number", 1); // Sets the variable with the key "number" to one
-    SimpleSave.Get<int>("number"); // Gets the variable with the key "number" and casts it to the type int
+    int number = SimpleSave.Get<int>("number"); // Gets the variable with the key "number" and casts it to the type int
 }
 ...
 ```
@@ -27,7 +27,7 @@ To load this data again you have to call `SimpleSave.Load("firstsave.save")` lik
 void Start() 
 {
     SimpleSave.Load("firstsave.save"); // Loads from "firstsave.save" into the buffer
-    SimpleSave.Get<int>("number"); // Gets the variable with the key "number" and casts it to the type int
+    int number = SimpleSave.Get<int>("number"); // Gets the variable with the key "number" and casts it to the type int
 }
 ...
 ```
